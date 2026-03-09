@@ -1,0 +1,69 @@
+{
+  "mcpServers": {
+    "filesystem": {
+      "command": "cmd",
+      "args": [
+        "/c", "npx", "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "C:\\Users\\ncohe\\OneDrive - Guestify"
+      ]
+    },
+    "sqlite": {
+      "command": "C:\\Users\\ncohe\\AppData\\Local\\Python\\pythoncore-3.14-64\\Scripts\\uvx.exe",
+      "args": [
+        "mcp-server-sqlite",
+        "--db-path",
+        "C:\\Users\\ncohe\\databases\\primus.db"
+      ]
+    },
+    "fetch": {
+      "command": "C:\\Users\\ncohe\\AppData\\Local\\Python\\pythoncore-3.14-64\\Scripts\\uvx.exe",
+      "args": [
+        "mcp-server-fetch"
+      ]
+    },
+    "google-workspace": {
+      "command": "C:\\Users\\ncohe\\AppData\\Local\\Python\\pythoncore-3.14-64\\Scripts\\uvx.exe",
+      "args": [
+        "workspace-mcp",
+        "--tool-tier",
+        "core"
+      ]
+    },
+    "git": {
+      "command": "C:\\Users\\ncohe\\AppData\\Local\\Python\\pythoncore-3.14-64\\Scripts\\uvx.exe",
+      "args": [
+        "mcp-server-git"
+      ]
+    },
+    "thinking": {
+      "command": "cmd",
+      "args": [
+        "/c", "npx", "-y",
+        "@modelcontextprotocol/server-sequential-thinking"
+      ]
+    },
+    "memory": {
+      "command": "cmd",
+      "args": [
+        "/c", "npx", "-y",
+        "@modelcontextprotocol/server-memory"
+      ]
+    },
+    "tavily": {
+      "command": "C:\\Users\\ncohe\\AppData\\Local\\Python\\pythoncore-3.14-64\\Scripts\\uvx.exe",
+      "args": [
+        "mcp-tavily"
+      ],
+      "env": {
+        "TAVILY_API_KEY": "tvly-dev-1NIcgS-gx419bAd12r2"
+      }
+    },
+    "odoo": {
+      "command": "C:\\Users\\ncohe\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe",
+      "args": [
+        "C:\\Users\\ncohe\\AppData\\Roaming\\Claude\\intuis_mcp\\odoo_mcp.py"
+      ]
+    }
+  }
+}
