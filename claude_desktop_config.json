@@ -23,9 +23,8 @@
       ]
     },
     "google-workspace": {
-      "command": "C:\\Users\\ncohe\\AppData\\Local\\Python\\pythoncore-3.14-64\\Scripts\\uvx.exe",
+      "command": "C:\\Users\\ncohe\\.local\\bin\\workspace-mcp.exe",
       "args": [
-        "workspace-mcp",
         "--tool-tier",
         "core"
       ]
